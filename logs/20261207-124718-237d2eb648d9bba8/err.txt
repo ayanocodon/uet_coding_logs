@@ -1,0 +1,45 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c_fyek_s\main.py", line 5
+    def uses_all(word, required):
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-75ovmqua\main.py", line 5
+    def uses_all(word, required):
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ovw9jeln\main.py", line 5
+    def uses_all(word, required):
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-95s8z1f3\main.py", line 5
+    def uses_all(word, required):
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_imjug2_\main.py", line 5
+    def uses_all(word, required):
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gj8j4zdl\main.py", line 5
+    def uses_all(word, required):
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tzai6ct7\main.py", line 5
+    def uses_all(word, required):
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-csx79jhb\main.py", line 5
+    def uses_all(word, required):
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7h3b8iff\main.py", line 5
+    def uses_all(word, required):
+    ^^^
+IndentationError: expected an indented block after function definition on line 1

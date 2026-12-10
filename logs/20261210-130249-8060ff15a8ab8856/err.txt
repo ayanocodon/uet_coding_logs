@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dsnxzh24\main.py", line 15, in <module>
+    print(new_d)
+          ^^^^^
+NameError: name 'new_d' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vz38uphh\main.py", line 15, in <module>
+    print(new_d)
+          ^^^^^
+NameError: name 'new_d' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-iiaruh31\main.py", line 15, in <module>
+    print(new_d)
+          ^^^^^
+NameError: name 'new_d' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_q8_20ir\main.py", line 15, in <module>
+    print(new_d)
+          ^^^^^
+NameError: name 'new_d' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mloml8td\main.py", line 15, in <module>
+    print(new_d)
+          ^^^^^
+NameError: name 'new_d' is not defined

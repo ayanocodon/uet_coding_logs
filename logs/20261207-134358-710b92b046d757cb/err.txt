@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ejh5dzp8\main.py", line 6, in <module>
+    d[positives]+=1
+      ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qhjftyfx\main.py", line 10, in <module>
+    d[zeros]+=1
+      ^^^^^
+NameError: name 'zeros' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ob94j35r\main.py", line 8, in <module>
+    d[negatives]+=1
+      ^^^^^^^^^
+NameError: name 'negatives' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y76r17hq\main.py", line 6, in <module>
+    d[positives]+=1
+      ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xurtjt1r\main.py", line 6, in <module>
+    d[positives]+=1
+      ^^^^^^^^^
+NameError: name 'positives' is not defined

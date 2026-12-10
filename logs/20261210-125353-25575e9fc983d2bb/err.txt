@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6wqk4ilm\main.py", line 9
+    if count > max or (count == max and (kq is None or i < kq):
+                                                              ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1zrw2j0h\main.py", line 9
+    if count > max or (count == max and (kq is None or i < kq):
+                                                              ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yywalk6b\main.py", line 9
+    if count > max or (count == max and (kq is None or i < kq):
+                                                              ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_yvs0uux\main.py", line 9
+    if count > max or (count == max and (kq is None or i < kq):
+                                                              ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u63jztcr\main.py", line 9
+    if count > max or (count == max and (kq is None or i < kq):
+                                                              ^
+SyntaxError: invalid syntax

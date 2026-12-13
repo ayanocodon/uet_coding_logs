@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-watptlo1\main.py", line 1
+    d = {'name': , 'age': }
+               ^
+SyntaxError: expression expected after dictionary key and ':'
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m53i0zbg\main.py", line 1
+    d = {'name': , 'age': }
+               ^
+SyntaxError: expression expected after dictionary key and ':'
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-r2pcymfe\main.py", line 1
+    d = {'name': , 'age': }
+               ^
+SyntaxError: expression expected after dictionary key and ':'
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-t2k4gtn3\main.py", line 1
+    d = {'name': , 'age': }
+               ^
+SyntaxError: expression expected after dictionary key and ':'

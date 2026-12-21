@@ -1,0 +1,12 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m4odobjm\main.py", line 9, in <module>
+    x = -b/a
+        ~~^~
+ZeroDivisionError: division by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jcs_2i_6\main.py", line 11, in <module>
+    print(f'{x:.2f}')
+             ^
+NameError: name 'x' is not defined

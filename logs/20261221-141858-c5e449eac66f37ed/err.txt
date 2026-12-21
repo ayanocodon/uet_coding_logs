@@ -1,0 +1,55 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4rsfth1j\main.py", line 10, in <module>
+    print(fun(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4rsfth1j\main.py", line 5, in fun
+    return YES
+           ^^^
+NameError: name 'YES' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qgwp5fkg\main.py", line 10, in <module>
+    print(fun(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qgwp5fkg\main.py", line 5, in fun
+    return YES
+           ^^^
+NameError: name 'YES' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-az0qjycz\main.py", line 10, in <module>
+    print(fun(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-az0qjycz\main.py", line 7, in fun
+    return No
+           ^^
+NameError: name 'No' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-82y4s73i\main.py", line 10, in <module>
+    print(fun(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-82y4s73i\main.py", line 5, in fun
+    return YES
+           ^^^
+NameError: name 'YES' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5d27xxy7\main.py", line 10, in <module>
+    print(fun(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5d27xxy7\main.py", line 5, in fun
+    return YES
+           ^^^
+NameError: name 'YES' is not defined
+=== #6 ===
+Process killed due to timeout
+=== #7 ===
+Process killed due to timeout
+=== #8 ===
+Process killed due to timeout
+=== #9 ===
+Process killed due to timeout
+=== #10 ===
+Process killed due to timeout

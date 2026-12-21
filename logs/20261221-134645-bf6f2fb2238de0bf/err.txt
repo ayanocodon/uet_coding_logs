@@ -1,0 +1,12 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-j7oxxv40\main.py", line 9, in <module>
+    x = -b/a
+        ~~^~
+ZeroDivisionError: division by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u635dyy0\main.py", line 9, in <module>
+    x = -b/a
+        ~~^~
+ZeroDivisionError: division by zero

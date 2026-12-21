@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-r758a5jo\main.py", line 5
+    print(sum:%2f)
+               ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ksgn58ok\main.py", line 5
+    print(sum:%2f)
+               ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ar_tocob\main.py", line 5
+    print(sum:%2f)
+               ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gvxtxjdr\main.py", line 5
+    print(sum:%2f)
+               ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vlx0win2\main.py", line 5
+    print(sum:%2f)
+               ^
+SyntaxError: invalid decimal literal

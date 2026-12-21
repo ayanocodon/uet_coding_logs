@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-71kej1c0\main.py", line 7
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-n8ytrlc9\main.py", line 7
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6l9zqahd\main.py", line 7
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wxvseke0\main.py", line 7
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-iji59_xt\main.py", line 7
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop

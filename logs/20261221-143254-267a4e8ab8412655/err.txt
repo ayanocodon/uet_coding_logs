@@ -1,0 +1,55 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jptamm0_\main.py", line 12, in <module>
+    print(fun(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jptamm0_\main.py", line 6, in fun
+    memo.append(x, y)
+    ~~~~~~~~~~~^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vkcjrmcw\main.py", line 12, in <module>
+    print(fun(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vkcjrmcw\main.py", line 6, in fun
+    memo.append(x, y)
+    ~~~~~~~~~~~^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-e_tznyyb\main.py", line 12, in <module>
+    print(fun(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-e_tznyyb\main.py", line 6, in fun
+    memo.append(x, y)
+    ~~~~~~~~~~~^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-piervyi3\main.py", line 12, in <module>
+    print(fun(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-piervyi3\main.py", line 6, in fun
+    memo.append(x, y)
+    ~~~~~~~~~~~^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xb3tqpb0\main.py", line 12, in <module>
+    print(fun(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xb3tqpb0\main.py", line 6, in fun
+    memo.append(x, y)
+    ~~~~~~~~~~~^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #6 ===
+Process killed due to timeout
+=== #7 ===
+Process killed due to timeout
+=== #8 ===
+Process killed due to timeout
+=== #9 ===
+Process killed due to timeout
+=== #10 ===
+Process killed due to timeout

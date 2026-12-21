@@ -1,0 +1,12 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-91nbk9gk\main.py", line 11, in <module>
+    print(f'{x:.2f}')
+             ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6ph6mwue\main.py", line 11, in <module>
+    print(f'{x:.2f}')
+             ^
+NameError: name 'x' is not defined

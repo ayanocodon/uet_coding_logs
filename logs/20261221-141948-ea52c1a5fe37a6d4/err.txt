@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u9imnny0\main.py", line 1, in <module>
+    memo
+NameError: name 'memo' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wl8bwvd5\main.py", line 1, in <module>
+    memo
+NameError: name 'memo' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y5gu1893\main.py", line 1, in <module>
+    memo
+NameError: name 'memo' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-o39jj5zm\main.py", line 1, in <module>
+    memo
+NameError: name 'memo' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2wvhryhi\main.py", line 1, in <module>
+    memo
+NameError: name 'memo' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-21x5b2z6\main.py", line 1, in <module>
+    memo
+NameError: name 'memo' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5ry22x8v\main.py", line 1, in <module>
+    memo
+NameError: name 'memo' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-slwl7eix\main.py", line 1, in <module>
+    memo
+NameError: name 'memo' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-og826_ux\main.py", line 1, in <module>
+    memo
+NameError: name 'memo' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4bcv4__1\main.py", line 1, in <module>
+    memo
+NameError: name 'memo' is not defined

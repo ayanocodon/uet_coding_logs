@@ -1,0 +1,4 @@
+  File "C:\Users\Admin\AppData\Local\Temp\uet-run-nyyyecjj\main.py", line 4
+    x, y = map(int, input().split())
+    ^
+IndentationError: expected an indented block after function definition on line 1

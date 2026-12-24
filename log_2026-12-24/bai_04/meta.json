@@ -1,0 +1,62 @@
+[
+  {
+    "testcase": 1,
+    "status": "OK",
+    "input_file": "testcases/tc_01_input.txt",
+    "result_file": "testcases/tc_01_output.txt",
+    "start": "2026-12-24T08:40:21.518",
+    "duration_s": 0.041,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "testcase": 2,
+    "status": "OK",
+    "input_file": "testcases/tc_02_input.txt",
+    "result_file": "testcases/tc_02_output.txt",
+    "start": "2026-12-24T08:40:21.579",
+    "duration_s": 0.041,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "testcase": 3,
+    "status": "OK",
+    "input_file": "testcases/tc_03_input.txt",
+    "result_file": "testcases/tc_03_output.txt",
+    "start": "2026-12-24T08:40:21.666",
+    "duration_s": 0.056,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "testcase": 4,
+    "status": "OK",
+    "input_file": "testcases/tc_04_input.txt",
+    "result_file": "testcases/tc_04_output.txt",
+    "start": "2026-12-24T08:40:21.757",
+    "duration_s": 0.038,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "testcase": 5,
+    "status": "OK",
+    "input_file": "testcases/tc_05_input.txt",
+    "result_file": "testcases/tc_05_output.txt",
+    "start": "2026-12-24T08:40:21.828",
+    "duration_s": 0.04,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  }
+]

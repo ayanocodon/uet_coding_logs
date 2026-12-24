@@ -1,0 +1,98 @@
+[
+  {
+    "testcase": 1,
+    "status": "OK",
+    "input_file": "testcases/tc_01_input.txt",
+    "result_file": "testcases/tc_01_output.txt",
+    "start": "2026-12-24T08:40:30.031",
+    "duration_s": 0.054,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "testcase": 2,
+    "status": "OK",
+    "input_file": "testcases/tc_02_input.txt",
+    "result_file": "testcases/tc_02_output.txt",
+    "start": "2026-12-24T08:40:30.116",
+    "duration_s": 0.06,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "testcase": 3,
+    "status": "OK",
+    "input_file": "testcases/tc_03_input.txt",
+    "result_file": "testcases/tc_03_output.txt",
+    "start": "2026-12-24T08:40:30.227",
+    "duration_s": 0.064,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "testcase": 4,
+    "status": "OK",
+    "input_file": "testcases/tc_04_input.txt",
+    "result_file": "testcases/tc_04_output.txt",
+    "start": "2026-12-24T08:40:30.340",
+    "duration_s": 0.05,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "testcase": 5,
+    "status": "OK",
+    "input_file": "testcases/tc_05_input.txt",
+    "result_file": "testcases/tc_05_output.txt",
+    "start": "2026-12-24T08:40:30.450",
+    "duration_s": 0.076,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "testcase": 6,
+    "status": "OK",
+    "input_file": "testcases/tc_06_input.txt",
+    "result_file": "testcases/tc_06_output.txt",
+    "start": "2026-12-24T08:40:30.588",
+    "duration_s": 0.058,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "testcase": 7,
+    "status": "OK",
+    "input_file": "testcases/tc_07_input.txt",
+    "result_file": "testcases/tc_07_output.txt",
+    "start": "2026-12-24T08:40:30.708",
+    "duration_s": 0.067,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "testcase": 8,
+    "status": "OK",
+    "input_file": "testcases/tc_08_input.txt",
+    "result_file": "testcases/tc_08_output.txt",
+    "start": "2026-12-24T08:40:30.839",
+    "duration_s": 0.068,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  }
+]
